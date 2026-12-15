@@ -1,0 +1,104 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "pester.handheld-search",
+	"name": "Geometry Dash Handheld Edition",
+	"version": "v1.1.0",
+	"developer": "Pester",
+	"description": "Play GD comfortably on handhelds, controllers and phones: menu cursor, big keyboard, quick search and more.",
+	"tags": [
+		"interface",
+		"utility",
+		"online"
+	],
+	"links": {
+		"source": "https://github.com/GeodeModsReal/HandHeld-Geode"
+	},
+	"settings": {
+		"controls-title": {
+			"type": "title",
+			"name": "Controller"
+		},
+		"controller-cursor": {
+			"type": "bool",
+			"name": "Menu Cursor",
+			"description": "Move through GD's menus with the D-pad or left stick and press <cg>A</c> to click. Only active while a controller is connected and you're not playing a level.",
+			"default": true
+		},
+		"page-buttons": {
+			"type": "bool",
+			"name": "LB / RB Page Flip",
+			"description": "Use <cy>LB</c> and <cy>RB</c> for the previous and next page in level lists.",
+			"default": true
+		},
+		"stick-scroll": {
+			"type": "bool",
+			"name": "Right Stick Scroll",
+			"description": "Scroll lists and comments with the right stick.",
+			"default": true
+		},
+		"rumble": {
+			"type": "bool",
+			"name": "Rumble",
+			"description": "Vibrate the controller when you die or beat a level.",
+			"default": true,
+			"platforms": ["win"]
+		},
+		"keyboard-title": {
+			"type": "title",
+			"name": "Keyboard & Search"
+		},
+		"keyboard-mode": {
+			"type": "string",
+			"name": "On-screen Keyboard",
+			"description": "When to open the big keyboard after tapping a text box. <cy>Controller connected</c> only opens it while a controller is plugged in.",
+			"default": "Controller connected",
+			"one-of": ["Controller connected", "Always", "Off"]
+		},
+		"list-search": {
+			"type": "bool",
+			"name": "Search Button on Level Lists",
+			"description": "Adds a search button to level lists (My Levels, saved levels, lists, online pages) that filters them by name.",
+			"default": true
+		},
+		"recent-count": {
+			"type": "int",
+			"name": "Recent Searches",
+			"description": "How many recent searches to show on the search keyboard (0 turns it off).",
+			"default": 5,
+			"min": 0,
+			"max": 8
+		},
+		"comfort-title": {
+			"type": "title",
+			"name": "Comfort"
+		},
+		"tap-area": {
+			"type": "float",
+			"name": "Bigger Tap Areas",
+			"description": "Makes buttons easier to hit on small touch screens without changing how they look. <cr>1.0</c> = off.",
+			"default": 1.0,
+			"min": 1.0,
+			"max": 1.6,
+			"control": { "slider": true, "slider-step": 0.05, "input": true }
+		},
+		"battery-saver": {
+			"type": "bool",
+			"name": "Battery Saver",
+			"description": "Lowers the frame rate in menus to save battery. Your normal frame rate comes back as soon as you play or open the editor.",
+			"default": false
+		},
+		"menu-fps": {
+			"type": "int",
+			"name": "Menu FPS",
+			"description": "Frame rate used in menus while Battery Saver is on.",
+			"default": 30,
+			"min": 15,
+			"max": 60
+		}
+	}
+}
