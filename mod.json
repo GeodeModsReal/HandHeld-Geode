@@ -1,0 +1,40 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "pester.handheld-search",
+	"name": "Handheld Search Bar",
+	"version": "v1.0.1",
+	"developer": "Pester",
+	"description": "A big on-screen keyboard and search bar for handheld players: works with touch or a controller.",
+	"tags": [
+		"interface",
+		"utility",
+		"online"
+	],
+	"settings": {
+		"keyboard-mode": {
+			"type": "string",
+			"name": "On-screen Keyboard",
+			"description": "When to open the big keyboard after tapping a text box. <cy>Controller connected</c> only opens it while a controller is plugged in.",
+			"default": "Controller connected",
+			"one-of": [
+				"Controller connected",
+				"Always",
+				"Off"
+			]
+		},
+		"list-search": {
+			"type": "bool",
+			"name": "Search Button on Level Lists",
+			"description": "Adds a search button to level lists (My Levels, saved levels, lists, online pages) that filters them by name.",
+			"default": true
+		}
+	},
+	"links": {
+		"source": "https://github.com/pester33/Handheld-mod"
+	}
+}
