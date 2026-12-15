@@ -652,10 +652,8 @@ static bool handleControllerKey(enumKeyCodes key) {
         if (auto browser = typeinfo_cast<LevelBrowserLayer*>(cursor->topLayer())) {
             bool next = key == enumKeyCodes::CONTROLLER_RB;
             auto arrow = next ? browser->m_rightArrow : browser->m_leftArrow;
-            if (arrow && arrow->isVisible()) {
-                if (next) browser->onNextPage(nullptr);
-                else browser->onPrevPage(nullptr);
-            }
+            // press GD's own arrow button (works on every platform)
+            if (arrow && arrow->isVisible() && arrow->isEnabled()) arrow->activate();
             return true;
         }
     }
